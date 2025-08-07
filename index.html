@@ -5,92 +5,57 @@
     </head>
     <body>
         <h1>Forms</h1>
-        <form action="whereToSendDataTo" method="POST">
-            <div>
-                <label for="fname">First Name</label>
-                <input type="text" id="fname" name="fname" placeholder="John" required>
-            </div>
+        <form action="pageToSendDataTo">
             
-            <br>
-
             <div>
-                <label for="lname">Last Name</label>
-                <input type="text" id="lname" name="lname" placeholder="Doe" required>
+                <label for="fname">First Name:</label>
+                <input type="text" id="fname" name="fname" placeholder="John">
             </div>
-
             <br>
-
             <div>
-                <label for="pword">Password</label>
-                <input type="password" id="pword" name="pass" minlength="8" maxlength="20" required>
+                <label for="lname">Last Name:</label>
+                <input type="text" id="lname" name="lname" placeholder="Doe">
             </div>
-
             <br>
-
             <div>
-                <label for="mail">Email</label>
-                <input type="email" id="mail" name="email" required>
+                <label for="quantity">Quantity:</label>
+                <input type="number" name="quantity" min="1" max="100" value="1">
             </div>
-
             <br>
-
             <div>
-                <label for="phone">Phone #</label>
-                <input type="tel" id="phone" name="phone" placeholder="123-456-7890" required>
+                <label for="telephone">Phone Number:</label>
+                <input type="tel" placeholder="333-333-33">
             </div>
-
             <br>
-
             <div>
-                <label for="quant">Quantity</label>
-                <input type="number" id="quant" name="quantity" min="1" max="100" required>
+                <label for="bday">Birthday:</label>
+                <input type="date">
             </div>
-
             <br>
-
             <div>
-                <label for="title">Title</label>
+                <label for="pick">Pickup</label>
+                <input type="radio" id="pick" name="collect" value="Pickup">
 
-                <label for="Mr.">Mr.</label>
-                <input type="radio" id="Mr." name="title" value="Mr.">
+                <label for="ship">Shipped</label>
+                <input type="radio" id="ship" name="collect" value="Shipped">
 
-                <label for="Mrs.">Mrs.</label>
-                <input type="radio" id="Mrs." name="title" value="Mrs.">
-
-                <label for="PhD.">PhD.</label>
-                <input type="radio" id="PhD." name="title" value="PhD.">
             </div>
-
             <br>
-
             <div>
-                <label for="payment">payment</label>
-                <select id="payment" name="payment">
-                    <option value="visa">visa</option>
-                    <option value="mastecard">mastercard</option>
-                    <option value="giftcard">giftcard</option>
+                <select>
+                    <option value="Large">Large</option>
+                    <option value="Small">Small</option>
                 </select>
             </div>
-
             <br>
-
-            <div>
-                <label for="checkb">Checkbox</label>
-                <input type="checkbox" id="checkb">
-            </div>
-
-            <br>
-
             <div>
                 <input type="reset">
             </div>
-
             <br>
-
             <div>
                 <input type="submit">
             </div>
-
+            
         </form>
     </body>
 </html>
